@@ -1,5 +1,5 @@
 ::: {.callout-note}
-**81 people** have filled out the cohort survey. Last refreshed November 30, 2026 at 11:50 PM.
+**81 people** have filled out the cohort survey. Last refreshed December 02, 2026 at 08:23 AM.
 :::
 
 Families are spread across 33 states and countries, most often **NC** (23), **China** (6), **VA** (5). The most common undergraduate backgrounds are **English & Literature**, **Biology & Life Sciences**, **Computer Science**. 80 distinct songs were nominated for the playlist.
