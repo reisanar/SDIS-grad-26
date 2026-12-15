@@ -2,7 +2,7 @@
 
 ## Play it right here
 
-Every one of these 80 clips streams straight from this page — no account, no login, nothing to install.
+Every one of these 79 clips streams straight from this page — no account, no login, nothing to install.
 
 <div class="preview-grid">
 <div class="preview-card">
@@ -31,9 +31,9 @@ Every one of these 80 clips streams straight from this page — no account, no l
   <audio controls preload="none" src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/99/e6/4999e60f-e2c7-b9f9-f1b7-aad74b787f21/mzaf_12717219127350994233.plus.aac.p.m4a"></audio>
 </div>
 <div class="preview-card">
-  <img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4a/18/5d/4a185d8e-ccb3-c8c8-d643-17d782291aa3/cover.jpg/300x300bb.jpg" alt="Album art for Sara&#x27; Perche Ti Amo" loading="lazy">
-  <div class="preview-meta"><strong>Sara&#x27; Perche Ti Amo</strong><br><span>Ricchi &amp; Poveri</span></div>
-  <audio controls preload="none" src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/04/47/6c04478e-e910-ed78-66c4-bac183383546/mzaf_336326340722790076.plus.aac.p.m4a"></audio>
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Music/c6/df/9d/mzi.ngbmjcuk.jpg/300x300bb.jpg" alt="Album art for Sarà Perché Ti Amo" loading="lazy">
+  <div class="preview-meta"><strong>Sarà Perché Ti Amo</strong><br><span>Ricchi &amp; Poveri</span></div>
+  <audio controls preload="none" src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/ac/60/39ac60f7-83dc-7c8d-e2f0-b884b2b806bc/mzaf_9174171345708646287.plus.aac.p.m4a"></audio>
 </div>
 <div class="preview-card">
   <img src="https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b9/f6/ee/b9f6ee50-e0c8-63e1-3c8d-6e07ec316743/00724386648150.rgb.jpg/300x300bb.jpg" alt="Album art for Santa Monica" loading="lazy">
@@ -181,11 +181,6 @@ Every one of these 80 clips streams straight from this page — no account, no l
   <audio controls preload="none" src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/c9/3b/19c93b8b-4c72-2483-8908-576e59b6b2bf/mzaf_8606273096861664826.plus.aac.p.m4a"></audio>
 </div>
 <div class="preview-card">
-  <img src="https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/59/dc/cb/59dccbb0-73f9-701e-7b5b-58c902ddfe68/09UMDIM00338.rgb.jpg/300x300bb.jpg" alt="Album art for White Horse" loading="lazy">
-  <div class="preview-meta"><strong>White Horse</strong><br><span>Taylor Swift</span></div>
-  <audio controls preload="none" src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/05/0b/74050b13-dd4d-3a45-09ad-5c9d0b039794/mzaf_11339468908111525306.plus.aac.p.m4a"></audio>
-</div>
-<div class="preview-card">
   <img src="https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/39/d6/b9/39d6b928-3782-0463-3108-5ba555039995/828768385227.jpg/300x300bb.jpg" alt="Album art for Oil and Water" loading="lazy">
   <div class="preview-meta"><strong>Oil and Water</strong><br><span>Incubus</span></div>
   <audio controls preload="none" src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/c3/a3/afc3a316-152b-7ee9-9be4-f6669d70c4d3/mzaf_12359694280506096892.plus.aac.p.m4a"></audio>
@@ -216,9 +211,9 @@ Every one of these 80 clips streams straight from this page — no account, no l
   <audio controls preload="none" src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/73/1c/e9731c7f-1165-8b77-c629-e3ac31209bc4/mzaf_17389188503354920975.plus.aac.p.m4a"></audio>
 </div>
 <div class="preview-card">
-  <img src="https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/36/fd/6b/36fd6bef-0bba-eeef-2190-915515fb9a71/dj.axrmyrqv.jpg/300x300bb.jpg" alt="Album art for O-o-h Child" loading="lazy">
-  <div class="preview-meta"><strong>O-o-h Child</strong><br><span>The Five Stairsteps</span></div>
-  <audio controls preload="none" src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/f5/52/a2f552b1-5d8b-65b1-4a42-7909b4865119/mzaf_7828707596150935558.plus.aac.p.m4a"></audio>
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/1b/48/16/1b481618-d8ca-da8c-5cf9-9b7ccf3aa376/886445169058.jpg/300x300bb.jpg" alt="Album art for O-o-h Child (Remastered)" loading="lazy">
+  <div class="preview-meta"><strong>O-o-h Child (Remastered)</strong><br><span>The Five Stairsteps</span></div>
+  <audio controls preload="none" src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/4b/a5/2c4ba5d0-c1c6-ad8c-38f8-e036d4061194/mzaf_15199567290826111390.plus.aac.p.m4a"></audio>
 </div>
 <div class="preview-card">
   <img src="https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a4/67/ba/a467ba62-87df-9d10-98d2-c517f68ac870/16UMGIM60882.rgb.jpg/300x300bb.jpg" alt="Album art for Synchronicity I (Remastered 2003)" loading="lazy">
@@ -259,6 +254,11 @@ Every one of these 80 clips streams straight from this page — no account, no l
   <img src="https://is1-ssl.mzstatic.com/image/thumb/Music/be/db/d5/mzi.ogksewov.jpg/300x300bb.jpg" alt="Album art for Are You Satisfied?" loading="lazy">
   <div class="preview-meta"><strong>Are You Satisfied?</strong><br><span>Marina and The Diamonds</span></div>
   <audio controls preload="none" src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/64/5e/74645ed1-5dc8-1c22-284d-6cb2afe6256c/mzaf_17148333042495288867.plus.aac.p.m4a"></audio>
+</div>
+<div class="preview-card">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/300x300bb.jpg" alt="Album art for Choosin&#x27; Texas" loading="lazy">
+  <div class="preview-meta"><strong>Choosin&#x27; Texas</strong><br><span>Ella Langley</span></div>
+  <audio controls preload="none" src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/49/4c/38494cb4-f9e0-1db4-0b84-8c478cb55390/mzaf_4251933786704889664.plus.aac.p.m4a"></audio>
 </div>
 <div class="preview-card">
   <img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/57/6f/a2/576fa272-91c5-658d-9d05-88d9787c0f1d/196873662978.jpg/300x300bb.jpg" alt="Album art for Loser" loading="lazy">
@@ -336,9 +336,9 @@ Every one of these 80 clips streams straight from this page — no account, no l
   <audio controls preload="none" src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/3e/ff/f23effa2-7a28-44a2-11a0-c2d7bcdf536f/mzaf_11060724122080581434.plus.aac.p.m4a"></audio>
 </div>
 <div class="preview-card">
-  <img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/a3/61/d6a36134-6c87-0ccd-7fd6-6d8eed67b44e/193436477017_DetoxUnitSchematicEPAlbumArtFinal.jpg/300x300bb.jpg" alt="Album art for Detonator" loading="lazy">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d5/41/c5/d541c574-506c-5422-d06b-3bea410c824e/193436468848_DetoxUnitDetonatorSingleArtFinal.jpg/300x300bb.jpg" alt="Album art for Detonator" loading="lazy">
   <div class="preview-meta"><strong>Detonator</strong><br><span>Detox Unit</span></div>
-  <audio controls preload="none" src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/3e/18/d93e18f2-8936-bc13-5b2e-0cdaf4e6d3a1/mzaf_6799042252621656162.plus.aac.p.m4a"></audio>
+  <audio controls preload="none" src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/35/a1/d935a107-ebf5-4190-1a42-749b710ab5b1/mzaf_15011483346296095197.plus.aac.p.m4a"></audio>
 </div>
 <div class="preview-card">
   <img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ab/7a/1a/ab7a1a63-08d9-e7e5-c747-c58bb1d7887f/859740024551_cover.jpg/300x300bb.jpg" alt="Album art for Human Being" loading="lazy">
@@ -391,11 +391,6 @@ Every one of these 80 clips streams straight from this page — no account, no l
   <audio controls preload="none" src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/c7/4b/87c74b44-17ff-023a-2984-19a0cc6ef56d/mzaf_4130028763967500566.plus.aac.p.m4a"></audio>
 </div>
 <div class="preview-card">
-  <img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ce/5d/58/ce5d5861-f18e-5830-01ae-6efbd6162b68/25UM1IM71979.rgb.jpg/300x300bb.jpg" alt="Album art for The Old Religion" loading="lazy">
-  <div class="preview-meta"><strong>The Old Religion</strong><br><span>Florence + the Machine</span></div>
-  <audio controls preload="none" src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/c1/c3/aac1c336-9e6c-3559-6263-06490ebaa80f/mzaf_4223394982073062591.plus.aac.p.m4a"></audio>
-</div>
-<div class="preview-card">
   <img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/76/00/c3/7600c30b-172f-63e3-01b8-6c36fdd9818f/199806987001.jpg/300x300bb.jpg" alt="Album art for The Hand" loading="lazy">
   <div class="preview-meta"><strong>The Hand</strong><br><span>Annabelle Dinda</span></div>
   <audio controls preload="none" src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/e7/83/88e783b5-9b9b-5e4a-a802-f6e306387308/mzaf_16871988842823555577.plus.aac.p.m4a"></audio>
@@ -416,7 +411,7 @@ Every one of these 80 clips streams straight from this page — no account, no l
 | 3 | Through the Fire | Chaka Khan | 1984.0 | energetic, energetic energetic, ready | [Spotify](https://open.spotify.com/search/Through%20the%20Fire%20Chaka%20Khan) · [Apple](https://music.apple.com/us/album/through-the-fire/266611641?i=266613256&uo=4) · [YouTube](https://www.youtube.com/results?search_query=Through%20the%20Fire%20Chaka%20Khan) |
 | 4 | Piano Concerto No. 3 in C Major, Op. 26: I. Andante - Allegro | Lang Lang, Sir Simon Rattle & Berlin Philharmonic Orchestra | 2013.0 | energetic, energetic energetic, ready | [Spotify](https://open.spotify.com/search/Prokofiev%20Piano%20Concerto%20No.3%20Lang%20lang) · [Apple](https://music.apple.com/us/album/piano-concerto-no-3-in-c-major-op-26-i-andante-allegro/692811520?i=692811560&uo=4) · [YouTube](https://www.youtube.com/results?search_query=Prokofiev%20Piano%20Concerto%20No.3%20Lang%20lang) |
 | 5 | Nice To Each Other | Olivia Dean | 2025.0 | energetic, energetic energetic, ready | [Spotify](https://open.spotify.com/search/Nice%20to%20Each%20Other%20Olivia%20Dean) · [Apple](https://music.apple.com/us/album/nice-to-each-other/1814620245?i=1814620247&uo=4) · [YouTube](https://www.youtube.com/results?search_query=Nice%20to%20Each%20Other%20Olivia%20Dean) |
-| 6 | Sara' Perche Ti Amo | Ricchi & Poveri | 1997.0 | energetic, energetic energetic, ready | [Spotify](https://open.spotify.com/search/Sara%20perche%20ti%20amo%20Ricchi%20E%20Poveri) · [Apple](https://music.apple.com/us/album/sara-perche-ti-amo/311429533?i=311429581&uo=4) · [YouTube](https://www.youtube.com/results?search_query=Sara%20perche%20ti%20amo%20Ricchi%20E%20Poveri) |
+| 6 | Sarà Perché Ti Amo | Ricchi & Poveri | 1981.0 | energetic, energetic energetic, ready | [Spotify](https://open.spotify.com/search/Sara%20perche%20ti%20amo%20Ricchi%20E%20Poveri) · [Apple](https://music.apple.com/us/album/sar%C3%A0-perch%C3%A9-ti-amo/252058348?i=252058375&uo=4) · [YouTube](https://www.youtube.com/results?search_query=Sara%20perche%20ti%20amo%20Ricchi%20E%20Poveri) |
 | 7 | Santa Monica | Everclear | 1995.0 | energized, pumped, dance want | [Spotify](https://open.spotify.com/search/Santa%20Monica%20Everclear) · [Apple](https://music.apple.com/us/album/santa-monica/724932312?i=724932681&uo=4) · [YouTube](https://www.youtube.com/results?search_query=Santa%20Monica%20Everclear) |
 | 8 | Hanging Out To Dry | Florence Road | 2025.0 | energized, pumped, dance want | [Spotify](https://open.spotify.com/search/Hanging%20Out%20to%20Dry%20Florence%20Road) · [Apple](https://music.apple.com/us/album/hanging-out-to-dry/1884602016?i=1884602113&uo=4) · [YouTube](https://www.youtube.com/results?search_query=Hanging%20Out%20to%20Dry%20Florence%20Road) |
 | 9 | London Song | Ninajirachi | 2025.0 | energized, pumped, dance want | [Spotify](https://open.spotify.com/search/London%20Song%20Ninajirachi) · [Apple](https://music.apple.com/us/album/london-song/1824602984?i=1824602985&uo=4) · [YouTube](https://www.youtube.com/results?search_query=London%20Song%20Ninajirachi) |
@@ -446,14 +441,14 @@ Every one of these 80 clips streams straight from this page — no account, no l
 | 33 | Francis Forever | Mitski | 2014.0 | home, calm, days | [Spotify](https://open.spotify.com/search/Francis%20Forever%20Mitski) · [Apple](https://music.apple.com/us/album/francis-forever/1070245429?i=1070245511&uo=4) · [YouTube](https://www.youtube.com/results?search_query=Francis%20Forever%20Mitski) |
 | 34 | sense (is) | hemlocke springs | 2026.0 | home, calm, days | [Spotify](https://open.spotify.com/search/Sense%20%28is%29%20Hemlock%20Springs) · [Apple](https://music.apple.com/us/album/sense-is/1877161526?i=1877161725&uo=4) · [YouTube](https://www.youtube.com/results?search_query=Sense%20%28is%29%20Hemlock%20Springs) |
 | 35 | Midnight in Harlem | Tedeschi Trucks Band | 2011.0 | home, calm, days | [Spotify](https://open.spotify.com/search/Midnight%20in%20Harlem%20Tedeschi%20Trucks%20Band) · [Apple](https://music.apple.com/us/album/midnight-in-harlem/434753148?i=434753214&uo=4) · [YouTube](https://www.youtube.com/results?search_query=Midnight%20in%20Harlem%20Tedeschi%20Trucks%20Band) |
-| 36 | White Horse | Taylor Swift | 2008.0 | home, calm, days | [Spotify](https://open.spotify.com/search/White%20Horse%20Taylor%20Swift) · [Apple](https://music.apple.com/us/album/white-horse/1452859090?i=1452859423&uo=4) · [YouTube](https://www.youtube.com/results?search_query=White%20Horse%20Taylor%20Swift) |
+| 36 | White Horse | Taylor Swift |  | home, calm, days | [Spotify](https://open.spotify.com/search/White%20Horse%20Taylor%20Swift) · [YouTube](https://www.youtube.com/results?search_query=White%20Horse%20Taylor%20Swift) |
 | 37 | Oil and Water | Incubus | 2006.0 | home, calm, days | [Spotify](https://open.spotify.com/search/Oil%20and%20Water%20Incubus) · [Apple](https://music.apple.com/us/album/oil-and-water/204285054?i=204285428&uo=4) · [YouTube](https://www.youtube.com/results?search_query=Oil%20and%20Water%20Incubus) |
 | 38 | Brand New Day | Demi Lovato & Disney | 2010.0 | home, calm, days | [Spotify](https://open.spotify.com/search/Loser%20I%20am%20not%20sure%20who%20the%20singer%20is%20but%20I%20just%20watched%20the%20Spider-Man%3A%20Brand%20New%20Day%20movie%20and%20it%20was%20as%20a%20song%20that%20stuck%20out%20from%20there.) · [Apple](https://music.apple.com/us/album/brand-new-day/1440622360?i=1440622492&uo=4) · [YouTube](https://www.youtube.com/results?search_query=Loser%20I%20am%20not%20sure%20who%20the%20singer%20is%20but%20I%20just%20watched%20the%20Spider-Man%3A%20Brand%20New%20Day%20movie%20and%20it%20was%20as%20a%20song%20that%20stuck%20out%20from%20there.) |
 | 39 | As | Stevie Wonder | 1976.0 | home, calm, days | [Spotify](https://open.spotify.com/search/As%20Stevie%20Wonder) · [Apple](https://music.apple.com/us/album/as/1745597958?i=1745599707&uo=4) · [YouTube](https://www.youtube.com/results?search_query=As%20Stevie%20Wonder) |
 | 40 | GWEN STEFANI | Waterparks | 2026.0 | home, calm, days | [Spotify](https://open.spotify.com/search/gwen%20stefani%20waterparks) · [Apple](https://music.apple.com/us/album/gwen-stefani/1894346508?i=1894346792&uo=4) · [YouTube](https://www.youtube.com/results?search_query=gwen%20stefani%20waterparks) |
 | 41 | Saltwater | Geowulf | 2016.0 | home, calm, days | [Spotify](https://open.spotify.com/search/Saltwater%20Geowulf) · [Apple](https://music.apple.com/us/album/saltwater/1316527015?i=1316530113&uo=4) · [YouTube](https://www.youtube.com/results?search_query=Saltwater%20Geowulf) |
 | 42 | It's My House | Diana Ross | 1979.0 | home, calm, days | [Spotify](https://open.spotify.com/search/It%E2%80%99s%20My%20House%20Diana%20Ross) · [Apple](https://music.apple.com/us/album/its-my-house/1445748288?i=1445749375&uo=4) · [YouTube](https://www.youtube.com/results?search_query=It%E2%80%99s%20My%20House%20Diana%20Ross) |
-| 43 | O-o-h Child | The Five Stairsteps | 1970.0 | home, calm, days | [Spotify](https://open.spotify.com/search/Ooh%20child%20%28things%20are%20going%20to%20go%20easier%29%20The%20Five%20Stairsteps) · [Apple](https://music.apple.com/us/album/o-o-h-child/254339333?i=254340117&uo=4) · [YouTube](https://www.youtube.com/results?search_query=Ooh%20child%20%28things%20are%20going%20to%20go%20easier%29%20The%20Five%20Stairsteps) |
+| 43 | O-o-h Child (Remastered) | The Five Stairsteps | 1970.0 | home, calm, days | [Spotify](https://open.spotify.com/search/Ooh%20child%20%28things%20are%20going%20to%20go%20easier%29%20The%20Five%20Stairsteps) · [Apple](https://music.apple.com/us/album/o-o-h-child-remastered/1124197821?i=1124198582&uo=4) · [YouTube](https://www.youtube.com/results?search_query=Ooh%20child%20%28things%20are%20going%20to%20go%20easier%29%20The%20Five%20Stairsteps) |
 | 44 | Synchronicity I (Remastered 2003) | The Police | 1983.0 | home, calm, days | [Spotify](https://open.spotify.com/search/Synchronicity%20I%20The%20Police) · [Apple](https://music.apple.com/us/album/synchronicity-i-remastered-2003/1440673959?i=1440673960&uo=4) · [YouTube](https://www.youtube.com/results?search_query=Synchronicity%20I%20The%20Police) |
 | 45 | Butterfly | Crazy Town | 1999.0 | home, calm, days | [Spotify](https://open.spotify.com/search/Butterfly%20David%20Tao) · [Apple](https://music.apple.com/us/album/butterfly/203303461?i=203304621&uo=4) · [YouTube](https://www.youtube.com/results?search_query=Butterfly%20David%20Tao) |
 | 46 | 360 | Charli xcx | 2024.0 | home, calm, days | [Spotify](https://open.spotify.com/search/360%20Charli%20xcx) · [Apple](https://music.apple.com/us/album/360/1762679425?i=1762679426&uo=4) · [YouTube](https://www.youtube.com/results?search_query=360%20Charli%20xcx) |
@@ -462,7 +457,7 @@ Every one of these 80 clips streams straight from this page — no account, no l
 | 49 | CIEL | GIMS | 2024.0 | home, calm, days | [Spotify](https://open.spotify.com/search/CIEL%20GIMS) · [Apple](https://music.apple.com/us/album/ciel/1780985303?i=1780985307&uo=4) · [YouTube](https://www.youtube.com/results?search_query=CIEL%20GIMS) |
 | 50 | What I Am | Edie Brickell & New Bohemians | 1988.0 | home, calm, days | [Spotify](https://open.spotify.com/search/What%20I%20Am%20Edie%20Brickell%20%26%20New%20Bohemians) · [Apple](https://music.apple.com/us/album/what-i-am/1440916509?i=1440916816&uo=4) · [YouTube](https://www.youtube.com/results?search_query=What%20I%20Am%20Edie%20Brickell%20%26%20New%20Bohemians) |
 | 51 | Are You Satisfied? | Marina and The Diamonds | 2010.0 | home, calm, days | [Spotify](https://open.spotify.com/search/Are%20You%20Satisfied%3F%20Marina%20and%20the%20Diamonds) · [Apple](https://music.apple.com/us/album/are-you-satisfied/371519868?i=371519870&uo=4) · [YouTube](https://www.youtube.com/results?search_query=Are%20You%20Satisfied%3F%20Marina%20and%20the%20Diamonds) |
-| 52 | Choosin’ Texas | Ella Langley |  | home, calm, days | [Spotify](https://open.spotify.com/search/Choosin%E2%80%99%20Texas%20Ella%20Langley) · [YouTube](https://www.youtube.com/results?search_query=Choosin%E2%80%99%20Texas%20Ella%20Langley) |
+| 52 | Choosin' Texas | Ella Langley | 2025.0 | home, calm, days | [Spotify](https://open.spotify.com/search/Choosin%E2%80%99%20Texas%20Ella%20Langley) · [Apple](https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150&uo=4) · [YouTube](https://www.youtube.com/results?search_query=Choosin%E2%80%99%20Texas%20Ella%20Langley) |
 | 53 | Loser | Tame Impala | 2025.0 | home, calm, days | [Spotify](https://open.spotify.com/search/Loser%20Tame%20Impala) · [Apple](https://music.apple.com/us/album/loser/1842957385?i=1842957386&uo=4) · [YouTube](https://www.youtube.com/results?search_query=Loser%20Tame%20Impala) |
 | 54 | Old Technology | Anthony Child | 2016.0 | home, calm, days | [Spotify](https://open.spotify.com/search/OLD%20TECHNOLOGY%20Slayyyter) · [Apple](https://music.apple.com/us/album/old-technology/1799307554?i=1799307557&uo=4) · [YouTube](https://www.youtube.com/results?search_query=OLD%20TECHNOLOGY%20Slayyyter) |
 | 55 | Losing You | Solange | 2012.0 | home, calm, days | [Spotify](https://open.spotify.com/search/Losing%20You%20Solange) · [Apple](https://music.apple.com/us/album/losing-you/1647451002?i=1647451003&uo=4) · [YouTube](https://www.youtube.com/results?search_query=Losing%20You%20Solange) |
@@ -478,7 +473,7 @@ Every one of these 80 clips streams straight from this page — no account, no l
 | 65 | Red | Taylor Swift | 2012.0 | home, calm, days | [Spotify](https://open.spotify.com/search/Red%20Taylor%20swift) · [Apple](https://music.apple.com/us/album/red/1440935340?i=1440935346&uo=4) · [YouTube](https://www.youtube.com/results?search_query=Red%20Taylor%20swift) |
 | 66 | Conceited | Lola Young | 2023.0 | home, calm, days | [Spotify](https://open.spotify.com/search/Conceited%20Lola%20Young) · [Apple](https://music.apple.com/us/album/conceited/1708632323?i=1708632329&uo=4) · [YouTube](https://www.youtube.com/results?search_query=Conceited%20Lola%20Young) |
 | 67 | Under Pressure (Single Version) [2017 Remastered Version] | Queen & David Bowie | 2017.0 | home, calm, days | [Spotify](https://open.spotify.com/search/Under%20Pressure%20Queen%20and%20David%20Bowie) · [Apple](https://music.apple.com/us/album/under-pressure-single-version-2017-remastered-version/1255088551?i=1255089803&uo=4) · [YouTube](https://www.youtube.com/results?search_query=Under%20Pressure%20Queen%20and%20David%20Bowie) |
-| 68 | Detonator | Detox Unit | 2026.0 | home, calm, days | [Spotify](https://open.spotify.com/search/Detonator%20Detox%20Unit) · [Apple](https://music.apple.com/us/album/detonator/6783886281?i=6783886287&uo=4) · [YouTube](https://www.youtube.com/results?search_query=Detonator%20Detox%20Unit) |
+| 68 | Detonator | Detox Unit | 2026.0 | home, calm, days | [Spotify](https://open.spotify.com/search/Detonator%20Detox%20Unit) · [Apple](https://music.apple.com/us/album/detonator/1894852771?i=1894852772&uo=4) · [YouTube](https://www.youtube.com/results?search_query=Detonator%20Detox%20Unit) |
 | 69 | Human Being | Anna Vaus | 2026.0 | home, calm, days | [Spotify](https://open.spotify.com/search/Human%20Being%20Anna%20Vaus) · [Apple](https://music.apple.com/us/album/human-being/6778341599?i=6778341602&uo=4) · [YouTube](https://www.youtube.com/results?search_query=Human%20Being%20Anna%20Vaus) |
 | 70 | Sweet Baby James | James Taylor | 1970.0 | home, calm, days | [Spotify](https://open.spotify.com/search/Sweet%20Baby%20James%20James%20Taylor) · [Apple](https://music.apple.com/us/album/sweet-baby-james/1480026454?i=1480026455&uo=4) · [YouTube](https://www.youtube.com/results?search_query=Sweet%20Baby%20James%20James%20Taylor) |
 | 71 | Mirror | Jeff Tweedy | 2025.0 | home, calm, days | [Spotify](https://open.spotify.com/search/Mirror%20Jeff%20Tweedy) · [Apple](https://music.apple.com/us/album/mirror/1825239073?i=1825239080&uo=4) · [YouTube](https://www.youtube.com/results?search_query=Mirror%20Jeff%20Tweedy) |
@@ -489,12 +484,12 @@ Every one of these 80 clips streams straight from this page — no account, no l
 | 76 | Rolling in the Deep | Adele | 2010.0 | nostalgic, nostalgic nostalgic, excited | [Spotify](https://open.spotify.com/search/Rolling%20in%20the%20Deep%20Adele) · [Apple](https://music.apple.com/us/album/rolling-in-the-deep/1544491232?i=1544491233&uo=4) · [YouTube](https://www.youtube.com/results?search_query=Rolling%20in%20the%20Deep%20Adele) |
 | 77 | Patience | Tame Impala | 2019.0 | nostalgic, nostalgic nostalgic, excited | [Spotify](https://open.spotify.com/search/Patience%20Tame%20Impala) · [Apple](https://music.apple.com/us/album/patience/1457154570?i=1457154574&uo=4) · [YouTube](https://www.youtube.com/results?search_query=Patience%20Tame%20Impala) |
 | 78 | Tiny Dancer | Elton John | 1971.0 | nostalgic, nostalgic nostalgic, excited | [Spotify](https://open.spotify.com/search/Little%20Dancer%20Elton%20John) · [Apple](https://music.apple.com/us/album/tiny-dancer/1434905226?i=1434905339&uo=4) · [YouTube](https://www.youtube.com/results?search_query=Little%20Dancer%20Elton%20John) |
-| 79 | The Old Religion | Florence + the Machine | 2025.0 | nostalgic, nostalgic nostalgic, excited | [Spotify](https://open.spotify.com/search/Old%20Religion%20Florence%20and%20the%20Machine) · [Apple](https://music.apple.com/us/album/the-old-religion/1848982417?i=1848982938&uo=4) · [YouTube](https://www.youtube.com/results?search_query=Old%20Religion%20Florence%20and%20the%20Machine) |
+| 79 | Old Religion | Florence and the Machine |  | nostalgic, nostalgic nostalgic, excited | [Spotify](https://open.spotify.com/search/Old%20Religion%20Florence%20and%20the%20Machine) · [YouTube](https://www.youtube.com/results?search_query=Old%20Religion%20Florence%20and%20the%20Machine) |
 | 80 | The Hand | Annabelle Dinda | 2025.0 | nostalgic, nostalgic nostalgic, excited | [Spotify](https://open.spotify.com/search/Whatever%20You%20Wanna%20Annabelle%20Dinda) · [Apple](https://music.apple.com/us/album/the-hand/1870334965?i=1870335195&uo=4) · [YouTube](https://www.youtube.com/results?search_query=Whatever%20You%20Wanna%20Annabelle%20Dinda) |
 | 81 | Heat Waves | Glass Animals | 2020.0 | nostalgic, nostalgic nostalgic, excited | [Spotify](https://open.spotify.com/search/Heat%20Waves%20Glass%20Animals) · [Apple](https://music.apple.com/us/album/heat-waves/1508562310?i=1508562516&uo=4) · [YouTube](https://www.youtube.com/results?search_query=Heat%20Waves%20Glass%20Animals) |
 
 
-*80 of 81 picks were matched automatically against the public music catalog — no API keys involved. 1 needed a manual look; they're listed in [`playlist_unmatched.csv`](docs_data/playlist_unmatched.csv).*
+*79 of 81 picks were matched automatically against the public music catalog — no API keys involved. 2 needed a manual look; they're listed in [`playlist_unmatched.csv`](docs_data/playlist_unmatched.csv).*
 
 
 ## Get this into your own Spotify or Apple library
